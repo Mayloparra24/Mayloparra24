@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 292" width="100%" role="img" aria-labelledby="title desc">
+  <title id="title">Simulación de gentle-view</title>
+  <desc id="desc">El agente pulsa Jobs en Gentle Shell GPUI y captura una ventana en la que se ven dos tareas en curso.</desc>
+  <rect width="1200" height="292" rx="20" fill="#0b1037"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#fffaf0">
+    <g font-weight="bold">
+      <text x="48" y="58"><tspan fill="#ffab90">01</tspan> · Clic en Jobs</text>
+      <text x="664" y="58"><tspan fill="#ffab90">02</tspan> · Captura simulada</text>
+    </g>
+    <rect x="48" y="86" width="488" height="164" rx="14" fill="#1c235a" stroke="#454d88" stroke-width="2"/>
+    <circle cx="78" cy="116" r="6" fill="#ffab90"/>
+    <circle cx="99" cy="116" r="6" fill="#b0a6ff"/>
+    <circle cx="120" cy="116" r="6" fill="#8593db"/>
+    <text x="153" y="125" font-size="26" fill="#c2caf8">Gentle Shell GPUI</text>
+    <path d="M49 144H535" stroke="#454d88" stroke-width="2"/>
+    <text x="119" y="208" fill="#c2caf8">Inicio</text>
+    <rect x="244" y="163" width="180" height="66" rx="12" fill="#514de1"/>
+    <text x="299" y="208" font-weight="bold">Jobs</text>
+    <path d="M387 198l48 30-22 3 12 23-13 6-12-24-14 15z" fill="#fffaf0" stroke="#0b1037" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M570 168h58m-20-21 21 21-21 21" fill="none" stroke="#ffab90" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="676" y="98" width="464" height="140" rx="8" fill="#1c235a"/>
+    <path d="M664 123V86h37m414 0h37v37m0 90v37h-37m-414 0h-37v-37" fill="none" stroke="#b0a6ff" stroke-width="5"/>
+    <text x="715" y="151" font-weight="bold">Jobs</text>
+    <circle cx="726" cy="195" r="10" fill="#66e5c1"/>
+    <text x="760" y="206">2 tareas en curso</text>
+  </g>
+</svg>

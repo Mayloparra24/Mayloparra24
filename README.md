@@ -1,73 +1,53 @@
-<div align="center">
-  <a href="https://maylocode.dev"><img src="./assets/banner.png" width="100%" alt="MayloCode: Hago webs que la gente recuerda. maylocode.dev" /></a>
-</div>
+<a href="https://maylocode.dev"><img src="./assets/maylo-parra.svg" width="100%" alt="Maylo Parra · Software Developer · Rust &amp; .NET · Costa Rica" /></a>
 
-<div align="center">
-  <a href="https://maylocode.dev"><img alt="Portafolio" src="https://img.shields.io/badge/Portafolio-maylocode.dev-0A0B2E?style=for-the-badge&labelColor=1D2BF0" /></a>
-  <a href="https://www.linkedin.com/in/maylo-parra-aguirre-298a61173/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Perfil_profesional-0A0B2E?style=for-the-badge&labelColor=1D2BF0" /></a>
-  <img alt="Ubicación: Costa Rica" src="https://img.shields.io/badge/Ubicación-Costa_Rica-0A0B2E?style=for-the-badge&labelColor=1D2BF0" />
-</div>
+<p align="center">
+  <strong>Open Source Maintainer · Developer Tools · Backend Engineering</strong><br />
+  <a href="https://maylocode.dev">Portafolio</a> ·
+  <a href="https://www.linkedin.com/in/maylo-parra-aguirre-298a61173/">LinkedIn</a> ·
+  <a href="https://maylocode.dev/#contacto">Contacto</a>
+</p>
 
-## Hola, soy Maylo Parra
+Mantengo **[Gentle Shell GPUI](https://github.com/Gentleman-Programming/gentle-shell-gpui)**, una aplicación de escritorio para trabajar con agentes de IA. Creé **[gentle-view](https://github.com/Mayloparra24/gentle-view)** para que esos agentes también puedan probar interfaces.
 
-Desarrollador **full stack** de Costa Rica y estudiante en la etapa final del Bachillerato en **Informática Empresarial de la Universidad de Costa Rica**.
+## gentle-view · Proyecto propio
 
-Desarrollo aplicaciones **web y móviles**, **API REST** y funcionalidades para sistemas empresariales. Me interesan la arquitectura de software, las pruebas, la seguridad y la ingeniería asistida por IA, con especial atención a la mantenibilidad.
+Creé una **CLI y un servidor MCP en Rust** para controlar aplicaciones GPUI en Windows sin modificar su código. El agente usa el árbol de accesibilidad, el teclado y el ratón para navegar y toma capturas para verificar el resultado.
 
-## Experiencia
+<a href="https://maylocode.dev/#gentle-view"><img src="./assets/gentle-view.svg" width="100%" alt="Simulación de gentle-view: el agente pulsa Jobs y captura una ventana con dos tareas en curso." /></a>
 
-**Desarrollador full stack · Práctica profesional en Softlithe**
+[**Probar la simulación →**](https://maylocode.dev/#gentle-view) · [Ver código en GitHub](https://github.com/Mayloparra24/gentle-view)
 
-Colaboro en el desarrollo y mantenimiento de un **ERP para clínicas y ópticas** que integra pacientes, expedientes, citas, inventario y facturación.
+## Gentle Shell GPUI · Mantenedor voluntario
 
-- Mantenimiento, corrección de errores y mejoras de módulos existentes.
-- Funcionalidades de punta a punta: **SQL Server → APIs .NET/C# → interfaces React**.
-- Frontend de una aplicación móvil con **Ionic y Angular**, conectada a una API en **.NET**.
-- Comparación de herramientas y servicios para apoyar decisiones técnicas.
+**[26 PR integrados](https://github.com/Gentleman-Programming/gentle-shell-gpui/pulls?q=is%3Apr+is%3Amerged+author%3AMayloparra24)** · Desde noviembre de 2026 reviso código y desarrollo funciones en Rust para Windows.
 
-> El ERP es software privado: por confidencialidad, no publico código ni capturas internos.
+- **Diagnóstico.** Añadí [Jobs](https://github.com/Gentleman-Programming/gentle-shell-gpui/pull/38) para ver tareas en curso y [el código de salida y los últimos errores](https://github.com/Gentleman-Programming/gentle-shell-gpui/pull/1365) cuando un agente se detiene.
+- **Privacidad.** Conecté el [consentimiento de telemetría](https://github.com/Gentleman-Programming/gentle-shell/pull/3597) con los [ajustes de escritorio](https://github.com/Gentleman-Programming/gentle-shell-gpui/pull/492).
+- **Actualizaciones.** Añadí controles para [actualizar Gentle Shell y Pi](https://github.com/Gentleman-Programming/gentle-shell-gpui/pull/133) y [ver si la actualización sigue en curso](https://github.com/Gentleman-Programming/gentle-shell-gpui/pull/221).
 
-## MayloCode, mi portafolio
+[**Ver las demos de Gentle Shell →**](https://maylocode.dev/#codigo)
 
-**[MayloCode](https://maylocode.dev)** es mi portafolio profesional, donde presento mi experiencia, proyectos y servicios de desarrollo, con contacto directo para empresas y reclutadores.
+También [unifiqué las categorías de error de los contratos de Chenaikit](https://github.com/nexoraorg/chenaikit/pull/349) en Rust y Soroban.
 
-Su diseño, llamado **Mural**, apuesta por titulares enormes sobre azul Klein, acentos en coral y lila, y animaciones nativas de CSS ligadas al scroll. Está construido con **Astro**, priorizando rendimiento, claridad y accesibilidad.
+## Softlithe · Práctica profesional
 
-<div align="center"><a href="https://maylocode.dev"><strong>Explorar maylocode.dev →</strong></a></div>
+**Desarrollador full stack · Julio a noviembre de 2026**
 
-## Proyectos
+- **ERP para ópticas.** Implementé filtros y paginación de facturas en React, C#/.NET y SQL Server. Adapté la API y los procedimientos en T-SQL a nuevas reglas de traslado de inventario.
+- **Aplicación móvil.** Integré el acceso con códigos de un solo uso, las citas y la consulta de facturas con Angular e Ionic.
 
-| Proyecto | Mi contribución | Stack |
-|---|---|---|
-| [**Weather App**](https://github.com/Mayloparra24/Vue3_Grupo1) | Aplicación de clima con API externa. Implementé videos de fondo según las condiciones del clima y mejoras en la presentación de la información. | `Vue 3` `JavaScript` |
+[Solicitar carta de recomendación →](https://maylocode.dev/#contacto)
 
-## Stack
+## Tecnologías
 
-| Área | Tecnologías |
-|---|---|
-| **Frontend** | React, Angular, TypeScript, Vue, Astro |
-| **Backend** | .NET / C#, Laravel, Python, FastAPI |
-| **Móvil** | Ionic, Capacitor |
-| **Datos** | SQL Server, PostgreSQL, MySQL |
-| **Herramientas** | Git, GitHub Actions, Docker, Linux |
+<img src="https://skillicons.dev/icons?i=rust,cs,dotnet,ts,react,angular,python,git&amp;theme=dark" alt="Rust, C#, .NET, TypeScript, React, Angular, Python y Git" />
 
-Exploro flujos de **desarrollo asistido por agentes de IA**, con énfasis en revisión de código, pruebas y automatización.
+<details>
+<summary><strong>Proyectos universitarios, formación y certificación</strong></summary>
 
-## Contribuciones open source
+- **BovWeightCR.** Combiné YOLO y estimación de profundidad para calcular el peso de un bovino a partir de una foto. Integré los modelos en FastAPI y desarrollé gran parte de la API en Laravel.
+- **Gestor de Restaurante.** Trabajé en usuarios, pedidos y pruebas de calidad con ASP.NET MVC y SQL Server. El equipo desplegó la aplicación en Azure.
+- **Informática Empresarial · Universidad de Costa Rica, Sede de Guanacaste.** Plan de estudios y Trabajo Comunal Universitario completos. Juramentación pendiente.
+- **Oracle Cloud Infrastructure Certified AI Foundations Associate** · 2026
 
-- **[Chenaikit · PR #349](https://github.com/nexoraorg/chenaikit/pull/349)**: contribución **fusionada** para estandarizar categorías compartidas de errores en contratos Rust/Soroban, con pruebas y documentación.
-- **[Gentle Shell · Issue #2469](https://github.com/Gentleman-Programming/gentle-shell/issues/2469)**: reporte reproducible sobre desinstalación y configuración de npm en Windows.
-- **[Gentle Shell · Issue #2468](https://github.com/Gentleman-Programming/gentle-shell/issues/2468)**: investigación de un fallo de persistencia de memoria.
-- **[Engram · Issue #1937](https://github.com/Gentleman-Programming/engram/issues/1937)**: reporte técnico sobre problemas de escritura SQLite en Windows.
-
-> Distingo entre contribuciones fusionadas y reportes técnicos: ambos aportan valor, pero no son equivalentes.
-
----
-
-<div align="center">
-  <strong>¿Hablamos de un proyecto o una oportunidad profesional?</strong>
-  <br /><br />
-  <a href="https://maylocode.dev"><strong>Portafolio y servicios</strong></a> · <a href="https://www.linkedin.com/in/maylo-parra-aguirre-298a61173/"><strong>LinkedIn</strong></a> · <a href="https://maylocode.dev/#contacto"><strong>Contacto</strong></a>
-  <br /><br />
-  <sub>MayloCode · Costa Rica</sub>
-</div>
+</details>
